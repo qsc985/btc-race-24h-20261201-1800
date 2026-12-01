@@ -1,0 +1,4 @@
+# Kit and local scratch: never committed. The kit ships the dev window and
+# the grader; the entry is main.ts, vendor/, README.md and LICENSE only.
+btc-race-24h-20261201-1800-kit/
+*.log
